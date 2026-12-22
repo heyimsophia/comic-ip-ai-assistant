@@ -1,0 +1,6 @@
+streamlit>=1.50
+psycopg[binary]
+python-dotenv
+openai
+pillow
+pydantic
